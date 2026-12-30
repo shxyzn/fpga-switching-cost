@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 338" width="920" height="338" role="img" aria-labelledby="title desc">
+<title id="title">작업 분할에 따라 달라지는 회로별 처리량</title>
+<desc id="desc">누적 정책에서 한 작업이면 B가 3억 개 전부를, 두 작업이면 절반을, 세 작업이면 삼분의 일을 맡는다. A 유지 대비 절감 중앙값은 각각 0.746초, 마이너스 1.568초, 마이너스 2.289초다.</desc>
+<rect width="920" height="338" rx="14" fill="#f5f8fb"/>
+<g font-family="Malgun Gothic, Apple SD Gothic Neo, sans-serif" font-size="17" fill="#18324b">
+<g font-weight="bold"><text x="30" y="42">작업 수</text><text x="140" y="42">누적 정책에서 각 회로가 처리한 원소 수 (백만 개)</text><text text-anchor="end" x="886" y="42">A 유지 대비 절감</text></g>
+<g transform="translate(0 66)"><text x="47" y="30">1개</text><rect x="140" width="540" height="46" fill="#08766c"/>
+<rect x="140" width="540" height="46" fill="none" stroke="#f5f8fb" stroke-width="2"/><text x="410" y="30" text-anchor="middle" fill="white">B · 300</text>
+<text x="885" y="31" font-weight="bold" font-size="22" text-anchor="end" fill="#08766c">+0.746초</text></g>
+<g transform="translate(0 134)"><text x="47" y="30">2개</text><rect x="140" width="540" height="46" fill="#08766c"/><rect x="140" width="270" height="46" fill="#38557c"/>
+<rect x="140" width="270" height="46" fill="none" stroke="#f5f8fb" stroke-width="2"/><text x="275" y="30" text-anchor="middle" fill="white">A · 150</text><rect x="410" width="270" height="46" fill="none" stroke="#f5f8fb" stroke-width="2"/><text x="545" y="30" text-anchor="middle" fill="white">B · 150</text>
+<text x="885" y="31" font-weight="bold" font-size="22" text-anchor="end" fill="#9b451e">−1.568초</text></g>
+<g transform="translate(0 202)"><text x="47" y="30">3개</text><rect x="140" width="540" height="46" fill="#08766c"/><rect x="140" width="360" height="46" fill="#38557c"/>
+<rect x="140" width="180" height="46" fill="none" stroke="#f5f8fb" stroke-width="2"/><text x="230" y="30" text-anchor="middle" fill="white">A · 100</text><rect x="320" width="180" height="46" fill="none" stroke="#f5f8fb" stroke-width="2"/><text x="410" y="30" text-anchor="middle" fill="white">A · 100</text><rect x="500" width="180" height="46" fill="none" stroke="#f5f8fb" stroke-width="2"/><text x="590" y="30" text-anchor="middle" fill="white">B · 100</text>
+<text x="885" y="31" font-weight="bold" font-size="22" text-anchor="end" fill="#9b451e">−2.289초</text></g>
+<path d="M30 272H890" stroke="#bdd0da"/><text x="30" y="309" font-size="16">모든 조건에서 총 3억 개 · 연산 블록 18개 · 교체 1회 · 조건별 40쌍의 중앙값</text></g></svg>
